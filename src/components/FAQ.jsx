@@ -4,7 +4,7 @@ import "./FAQ.css";
 
 const FAQS = [
   {
-    q: "Is contacting Debt Resolution Federation free?",
+    q: "Is contacting Improve My Credit free?",
     a: "Yes. Your initial consultation, eligibility check and personalised debt advice are 100% free of charge. We will only ever charge a fee if you choose to proceed with a formal debt solution like an IVA, and any fees are explained clearly and in writing before you commit to anything.",
   },
   {
@@ -41,7 +41,7 @@ export default function FAQ() {
           <p>
             We get the same questions every day — and we love answering them. If yours is not
             covered here, give us a call on{" "}
-            <a href="tel:03330916630">0333 091 6630</a> and we will be happy to help.
+            <a href="tel:+44 161 5096 075">+44 161 5096 075</a> and we will be happy to help.
           </p>
           <a href="#contact-form" className="btn btn--primary faq__cta">
             Speak to an Adviser

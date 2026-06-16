@@ -53,7 +53,8 @@ export default function Contact() {
               </span>
               <div>
                 <h4>Visit Our Office</h4>
-                <p>21 Garlick Hill, London EC4V 2AU, United Kingdom</p>
+                <p>20-22 Wenlock Road, London, England, N1 7GU
+</p>
               </div>
             </li>
             <li>
@@ -63,7 +64,7 @@ export default function Contact() {
               <div>
                 <h4>Free Advice Line</h4>
                 <p>
-                  <a href="tel:03330916630">0333 091 6630</a>
+                  <a href="tel:+44 161 5096 075">+44 161 5096 075</a>
                 </p>
               </div>
             </li>
@@ -74,8 +75,8 @@ export default function Contact() {
               <div>
                 <h4>Email Us</h4>
                 <p>
-                  <a href="mailto:info@debtresolutionfederation.org.uk">
-                    info@debtresolutionfederation.org.uk
+                  <a href="mailto:info@improvemycredit.org.uk">
+                    info@improvemycredit.org.uk
                   </a>
                 </p>
               </div>
@@ -105,7 +106,7 @@ export default function Contact() {
               <p>
                 A member of our friendly UK team will be in touch within one working day. If your
                 situation is urgent, please call us on{" "}
-                <a href="tel:03330916630">0333 091 6630</a>.
+                <a href="tel:+44 161 5096 075">+44 161 5096 075</a>.
               </p>
             </div>
           ) : (
@@ -116,7 +117,7 @@ export default function Contact() {
               {status === "error" && (
                 <div className="contact__error-banner">
                   Something went wrong. Please try again or call us on{" "}
-                  <a href="tel:03330916630">0333 091 6630</a>.
+                  <a href="tel:+44 161 5096 075">+44 161 5096 075</a>.
                 </div>
               )}
 
@@ -190,7 +191,7 @@ export default function Contact() {
               <label className="contact__check">
                 <input type="checkbox" required />
                 <span>
-                  I agree to be contacted by Debt Resolution Federation and have read the{" "}
+                  I agree to be contacted by Improve My Credit and have read the{" "}
                   <a href="#footer">privacy policy</a>.
                 </span>
               </label>

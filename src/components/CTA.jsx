@@ -14,8 +14,8 @@ export default function CTA() {
           </p>
         </div>
         <div className="cta__actions">
-          <a href="tel:03330916630" className="btn btn-accent cta__btn">
-            <FiPhoneCall aria-hidden /> Call 0333 091 6630
+          <a href="tel:+44 161 5096 075" className="btn btn-accent cta__btn">
+            <FiPhoneCall aria-hidden /> Call +44 161 5096 075
           </a>
           <a href="#contact-form" className="btn cta__btn cta__btn--ghost">
             Request a callback <FiArrowRight aria-hidden />

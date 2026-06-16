@@ -14,7 +14,7 @@ export default function Hero() {
             Get out of debt — <span className="hero__accent">with dignity, not judgement.</span>
           </h1>
           <p className="hero__lede">
-            Since 2013, Debt Resolution Federation has helped thousands of people across the UK
+            Since 2013, Improve My Credit has helped thousands of people across the UK
             take back control of their finances. Free, confidential advice from friendly experts —
             and a clear, achievable path to a debt-free future.
           </p>
@@ -38,8 +38,8 @@ export default function Hero() {
             <a href="#contact-form" className="btn btn--primary">
               Start Free Assessment <FiArrowRight aria-hidden />
             </a>
-            <a href="tel:03330916630" className="btn btn--outline-dark">
-              <FiPhoneCall aria-hidden /> 0333 091 6630
+            <a href="tel:+44 161 5096 075" className="btn btn--outline-dark">
+              <FiPhoneCall aria-hidden /> +44 161 5096 075
             </a>
           </div>
 

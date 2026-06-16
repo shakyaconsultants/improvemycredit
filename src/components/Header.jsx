@@ -26,8 +26,8 @@ export default function Header() {
     <header className={`header ${scrolled ? "header--scrolled" : ""}`}>
       <div className="container header__inner">
 
-        <a href="#top" className="header__brand" aria-label="Debt Resolution Federation home">
-          <img src={logo} alt="Debt Resolution Federation" className="header__logo" />
+        <a href="#top" className="header__brand" aria-label="Improve My Credits home">
+          <img src={logo} alt="Improve My Credit" className="header__logo" />
         </a>
 
         <nav className={`header__nav ${open ? "is-open" : ""}`} aria-label="Primary navigation">
@@ -43,11 +43,11 @@ export default function Header() {
         </nav>
 
         <div className="header__cta">
-          <a href="tel:03330916630" className="header__phone">
+          <a href="tel:+44 161 5096 075" className="header__phone">
             <FiPhone aria-hidden />
             <span>
               <small>Free advice line</small>
-              <strong>0333 091 6630</strong>
+              <strong>+44 161 5096 075</strong>
             </span>
           </a>
           <a href="#contact-form" className="btn btn--primary header__btn">
