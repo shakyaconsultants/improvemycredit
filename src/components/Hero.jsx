@@ -4,50 +4,54 @@ import "./Hero.css";
 export default function Hero() {
   return (
     <section className="hero" id="top">
-      <div className="hero__bg" aria-hidden />
+      <div className="hero__backdrop" aria-hidden />
       <div className="container hero__inner">
-        <div className="hero__copy">
+        <div className="hero__intro">
           <span className="hero__pill">
-            <FiShield aria-hidden /> Regulated UK Debt Help &amp; IVA Specialists
+            <FiShield aria-hidden /> Trusted UK Debt Advice &amp; Individual Voluntary Arrangement Specialists
           </span>
           <h1>
-            Get out of debt — <span className="hero__accent">with dignity, not judgement.</span>
+            Regain control of your finances —{" "}
+            <span className="hero__accent">with respect, clarity, and professional support.</span>
           </h1>
           <p className="hero__lede">
-            Since 2013, Improve My Credit has helped thousands of people across the UK
-            take back control of their finances. Free, confidential advice from friendly experts —
-            and a clear, achievable path to a debt-free future.
-          </p>
-
-          <ul className="hero__bullets">
-            <li>
-              <FiCheck aria-hidden /> One affordable monthly payment
-            </li>
-            <li>
-              <FiCheck aria-hidden /> Stop interest, charges &amp; creditor calls
-            </li>
-            <li>
-              <FiCheck aria-hidden /> Write off a large portion of unaffordable debt
-            </li>
-            <li>
-              <FiCheck aria-hidden /> Protected under UK insolvency legislation
-            </li>
-          </ul>
-
-          <div className="hero__ctas">
-            <a href="#contact-form" className="btn btn--primary">
-              Start Free Assessment <FiArrowRight aria-hidden />
-            </a>
-            <a href="tel:+44 161 5096 075" className="btn btn--outline-dark">
-              <FiPhoneCall aria-hidden /> +44 161 5096 075
-            </a>
-          </div>
-
-          <p className="hero__fineprint">
-            100% free, confidential advice · No obligation · FCA-aware service
+            Since 2013, Improve My Credit has supported thousands of individuals and families
+            across the United Kingdom in addressing unmanageable debt. Receive complimentary,
+            confidential guidance from experienced advisers and a structured, achievable pathway
+            towards financial stability.
           </p>
         </div>
 
+        <div className="hero__lower">
+          <ul className="hero__bullets">
+            <li>
+              <FiCheck aria-hidden /> One consolidated, affordable monthly payment
+            </li>
+            <li>
+              <FiCheck aria-hidden /> Protection from further interest, charges &amp; creditor contact
+            </li>
+            <li>
+              <FiCheck aria-hidden /> Potential write-off of debt you cannot reasonably afford
+            </li>
+            <li>
+              <FiCheck aria-hidden /> Formal solutions governed by UK insolvency legislation
+            </li>
+          </ul>
+
+          <div className="hero__action">
+            <div className="hero__ctas">
+              <a href="#contact-form" className="btn btn--primary">
+                Begin Your Free Assessment <FiArrowRight aria-hidden />
+              </a>
+              <a href="tel:+44 161 5096 075" className="btn btn--outline-dark">
+                <FiPhoneCall aria-hidden /> +44 161 5096 075
+              </a>
+            </div>
+            <p className="hero__fineprint">
+              Complimentary and confidential advice · No obligation to proceed · FCA-aware service standards
+            </p>
+          </div>
+        </div>
       </div>
     </section>
   );

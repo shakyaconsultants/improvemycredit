@@ -11,33 +11,33 @@ import "./WhyUs.css";
 const REASONS = [
   {
     icon: FiHeadphones,
-    title: "UK-based, human advisers",
-    body: "Real people, real conversations — never call centres or scripts. Our team is based in the UK and trained to listen.",
+    title: "UK-based specialist advisers",
+    body: "Direct access to experienced professionals based in the United Kingdom — not scripted call centres or impersonal processes.",
   },
   {
     icon: FiUserCheck,
-    title: "Tailored, never templated",
-    body: "Every recommendation is built around your numbers, your family, your future — not a generic sales pipeline.",
+    title: "Personalised recommendations",
+    body: "Every suggestion is shaped by your financial profile, household responsibilities, and future priorities — never by a generic sales model.",
   },
   {
     icon: FiLock,
-    title: "Strictly confidential",
-    body: "Your details are encrypted, never sold, and only shared with the licensed Insolvency Practitioner you choose to work with.",
+    title: "Confidentiality assured",
+    body: "Your information is handled securely, never sold, and disclosed only to the licensed Insolvency Practitioner you elect to engage.",
   },
   {
     icon: FiTag,
-    title: "No hidden fees",
-    body: "We are transparent about every cost up front — and we will always tell you if a free debt charity is a better fit.",
+    title: "Full fee transparency",
+    body: "All potential costs are explained upfront. We will always advise if a complimentary debt charity service may better serve your needs.",
   },
   {
     icon: FiThumbsUp,
-    title: "13+ years of experience",
-    body: "Founded in 2013, we have helped over 12,000 UK households move from financial stress to financial freedom.",
+    title: "Established since 2013",
+    body: "With over thirteen years of experience, we have supported more than 12,000 UK households in transitioning from financial distress to stability.",
   },
   {
     icon: FiClock,
-    title: "Fast, simple process",
-    body: "Most clients have a clear plan in place within 7 days of their first call — and creditor pressure stops in its tracks.",
+    title: "Efficient, structured process",
+    body: "The majority of clients establish a clear plan within seven days of their initial consultation, with creditor contact often ceasing promptly thereafter.",
   },
 ];
 
@@ -47,10 +47,10 @@ export default function WhyUs() {
       <div className="container">
         <div className="section-head">
           <span className="eyebrow">Why Choose Us</span>
-          <h2>The UK debt-help service that puts people first.</h2>
+          <h2>A UK debt advisory service committed to putting clients first.</h2>
           <p>
-            Six reasons thousands of UK families have trusted Improve My Credit to guide
-            them out of debt — calmly, clearly, and without judgement.
+            Six reasons thousands of UK households have entrusted Improve My Credit to guide
+            them towards financial recovery — with clarity, professionalism, and respect.
           </p>
         </div>
 
@@ -60,8 +60,10 @@ export default function WhyUs() {
               <span className="why__icon" aria-hidden>
                 <Icon />
               </span>
-              <h3>{title}</h3>
-              <p>{body}</p>
+              <div className="why__body">
+                <h3>{title}</h3>
+                <p>{body}</p>
+              </div>
             </div>
           ))}
         </div>

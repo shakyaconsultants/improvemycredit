@@ -4,22 +4,26 @@ import "./CTA.css";
 export default function CTA() {
   return (
     <section className="cta" aria-label="Take the first step">
-      <div className="container cta__inner">
-        <div className="cta__copy">
+      <div className="container">
+        <div className="cta__box cta__box--gradient">
           <span className="cta__pill">Take the first step today</span>
-          <h2>You do not have to face debt alone.</h2>
+          <h2>You need not navigate debt alone.</h2>
           <p>
-            One free, confidential phone call is all it takes to start moving forward. Our friendly
-            UK advisers are ready to listen — with no judgement, no pressure, and no obligation.
+            A single complimentary, confidential conversation can begin your path towards
+            resolution. Our UK advisory team is available to listen — without judgement,
+            pressure, or obligation.
           </p>
-        </div>
-        <div className="cta__actions">
-          <a href="tel:+44 161 5096 075" className="btn btn-accent cta__btn">
-            <FiPhoneCall aria-hidden /> Call +44 161 5096 075
-          </a>
-          <a href="#contact-form" className="btn cta__btn cta__btn--ghost">
-            Request a callback <FiArrowRight aria-hidden />
-          </a>
+
+          <div className="cta__actions">
+            <a href="tel:+44 161 5096 075" className="cta__tile cta__tile--call">
+              <FiPhoneCall aria-hidden />
+              <span>Call +44 161 5096 075</span>
+            </a>
+            <a href="#contact-form" className="cta__tile cta__tile--form">
+              <FiArrowRight aria-hidden />
+              <span>Request a Complimentary Callback</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>

@@ -31,7 +31,7 @@ export default function Header() {
         </a>
 
         <nav className={`header__nav ${open ? "is-open" : ""}`} aria-label="Primary navigation">
-          <ul>
+          <ul className="header__nav-list">
             {NAV.map((item) => (
               <li key={item.href}>
                 <a href={item.href} onClick={() => setOpen(false)}>
@@ -44,14 +44,14 @@ export default function Header() {
 
         <div className="header__cta">
           <a href="tel:+44 161 5096 075" className="header__phone">
-            <FiPhone aria-hidden />
+            <span className="header__phone-icon" aria-hidden><FiPhone /></span>
             <span>
-              <small>Free advice line</small>
+              <small>Support line</small>
               <strong>+44 161 5096 075</strong>
             </span>
           </a>
           <a href="#contact-form" className="btn btn--primary header__btn">
-            Get Free Advice
+            Get Help
           </a>
           <button
             className="header__toggle"

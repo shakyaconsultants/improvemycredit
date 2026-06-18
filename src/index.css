@@ -87,8 +87,8 @@ ul  { list-style: none; }
   border-color: var(--green-accent);
 }
 .btn--primary:hover {
-  background: #79b032;
-  border-color: #79b032;
+  background: #c8e7f0;
+  border-color: #c8e7f0;
   box-shadow: 0 4px 14px rgba(141,198,63,.40);
 }
 

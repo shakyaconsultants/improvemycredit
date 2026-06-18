@@ -1,40 +1,60 @@
 .trustbar {
-  background: var(--white);
-  border-top: 1px solid var(--cream-dark);
-  border-bottom: 1px solid var(--cream-dark);
-  padding: 22px 0;
+  position: relative;
+  z-index: 2;
+  margin-top: -24px;
+  padding-bottom: 40px;
 }
 
 .trustbar__inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
-  flex-wrap: wrap;
+  /* flex-wrap: wrap; */
+  gap: 16px 20px;
+  padding: 18px 28px;
+  background: var(--white);
+  border: 1px solid var(--cream-dark);
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(24, 100, 123, 0.08);
 }
 
 .trustbar__item {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   color: var(--charcoal);
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 500;
 }
 
 .trustbar__item svg {
-  width: 22px;
-  height: 22px;
-  color: var(--green-mid);
+  width: 18px;
+  height: 18px;
+  color: var(--green-dark);
   flex-shrink: 0;
 }
 
-@media (max-width: 740px) {
+@media (max-width: 980px) {
   .trustbar__inner {
     justify-content: center;
-    gap: 14px 22px;
+    padding: 16px 22px;
   }
+}
+
+@media (max-width: 600px) {
+  .trustbar {
+    margin-top: -16px;
+    padding-bottom: 32px;
+  }
+
+  .trustbar__inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px 20px;
+  }
+
   .trustbar__item {
-    font-size: 0.82rem;
+    font-size: 0.85rem;
   }
 }
