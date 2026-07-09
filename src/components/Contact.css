@@ -316,6 +316,12 @@
   font-weight: 600;
 }
 
+.contact__error-detail {
+  margin: 8px 0 0;
+  font-size: 0.82rem;
+  opacity: 0.9;
+}
+
 @keyframes spin {
   to { transform: rotate(360deg); }
 }

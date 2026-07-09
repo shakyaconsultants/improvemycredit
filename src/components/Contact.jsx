@@ -1,29 +1,37 @@
 import { useState, useRef } from "react";
-import emailjs from "@emailjs/browser";
 import { FiMapPin, FiPhone, FiMail, FiClock, FiSend, FiCheck, FiLoader } from "react-icons/fi";
 import "./Contact.css";
-
-const EMAILJS_SERVICE_ID  = "service_n0871bb";
-const EMAILJS_TEMPLATE_ID = "template_qun92kg";
-const EMAILJS_PUBLIC_KEY  = "fcz52YxDXsbAe9-7K";
 
 export default function Contact() {
   const formRef  = useRef(null);
   const [status, setStatus] = useState("idle");
+  const [errorMessage, setErrorMessage] = useState("");
 
   const onSubmit = async (e) => {
     e.preventDefault();
     setStatus("sending");
+    setErrorMessage("");
+
+    const formData = new FormData(formRef.current);
+    const payload = Object.fromEntries(formData.entries());
+
     try {
-      await emailjs.sendForm(
-        EMAILJS_SERVICE_ID,
-        EMAILJS_TEMPLATE_ID,
-        formRef.current,
-        EMAILJS_PUBLIC_KEY
-      );
+      const response = await fetch("/api/enquiry", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+
+      const data = await response.json().catch(() => ({}));
+
+      if (!response.ok) {
+        throw new Error(data.error || "Request failed");
+      }
+
       setStatus("success");
     } catch (err) {
-      console.error("EmailJS error:", err);
+      console.error("Enquiry error:", err);
+      setErrorMessage(err.message || "Something went wrong");
       setStatus("error");
     }
   };
@@ -101,6 +109,9 @@ export default function Contact() {
                   <div className="contact__error-banner">
                     We were unable to submit your enquiry. Please try again or contact us directly on{" "}
                     <a href="tel:+44 161 5096 075">+44 161 5096 075</a>.
+                    {errorMessage && (
+                      <p className="contact__error-detail">{errorMessage}</p>
+                    )}
                   </div>
                 )}
 
